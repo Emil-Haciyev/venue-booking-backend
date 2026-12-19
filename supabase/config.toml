@@ -1,0 +1,9 @@
+project_id = "venue-booking-backend"
+
+# Customers have no account, so this function is public and checks its own input.
+[functions.request-booking]
+verify_jwt = false
+
+# Only signed-in users get through. The database then checks that they are staff.
+[functions.decide-booking]
+verify_jwt = true
