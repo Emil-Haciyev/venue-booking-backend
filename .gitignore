@@ -1,0 +1,9 @@
+# Secrets never go to GitHub
+.env
+.env.*
+
+# Supabase CLI
+supabase/.temp/
+supabase/.branches/
+
+node_modules/

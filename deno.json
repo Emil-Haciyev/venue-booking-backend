@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "test": "deno test --allow-read --allow-env --allow-sys",
+    "check": "deno fmt --check && deno lint && deno check supabase/functions tests"
+  },
+  "imports": {
+    "@electric-sql/pglite": "npm:@electric-sql/pglite@^0.6.3"
+  },
+  "fmt": { "lineWidth": 100, "exclude": ["README.md"] },
+  "lint": { "rules": { "exclude": ["no-import-prefix"] } }
+}
